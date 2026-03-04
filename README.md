@@ -1,6 +1,6 @@
 # Hey, I'm Seth 👋
 
-CS student at SNHU graduating April 2026, focused on **software development** with a strong interest in backend systems, full-stack applications, and secure coding practices.
+CS student at SNHU graduating May 2026, focused on **software development** with a strong interest in backend systems, full-stack applications, and secure coding practices.
 
 ---
 
